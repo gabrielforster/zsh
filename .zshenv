@@ -49,6 +49,7 @@ fi
 
 [[ -d "$HOME/.opencode/bin" ]] && path=("$HOME/.opencode/bin" $path)
 
+[[ -d "$HOME/.local/share/limitr/shims" ]] && path=("$HOME/.local/share/limitr/shims" $path)
 export PATH
 
 # Pager for man
