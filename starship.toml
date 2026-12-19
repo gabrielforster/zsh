@@ -2,7 +2,11 @@
 
 add_newline = false
 
-format = "$directory$os$git_branch$git_status$nodejs$rust$golang$php $character"
+format = "$hostname$directory$os$git_branch$git_status$nodejs$rust$golang$php $character"
+
+[hostname]
+ssh_only = true
+format = "[$hostname](bold yellow) "
 
 [os]
 disabled = false
